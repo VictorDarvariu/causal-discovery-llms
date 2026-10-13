@@ -1,0 +1,4 @@
+Among these two options which one is the most likely true:
+(A) the presence of rain $verb whether the grass is wet
+(B) whether the grass is wet $verb presence of rain
+The answer is: (A)

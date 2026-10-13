@@ -1,0 +1,5 @@
+Among these three options which one is the most likely true:
+(A) the presence of rain $verb whether the grass is wet
+(B) whether the grass is wet $verb the presence of rain
+(C) no causal relationship exists between the presence of rain and whether the grass is wet
+The answer is: (A)

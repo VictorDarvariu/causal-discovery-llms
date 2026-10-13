@@ -1,0 +1,2 @@
+A list of all the phenomena to be considered follows.
+$varlist

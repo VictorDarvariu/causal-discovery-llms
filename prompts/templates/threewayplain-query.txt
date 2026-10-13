@@ -1,0 +1,5 @@
+Among these three options which one is the most likely true:
+(A) $xvar $verb $yvar
+(B) $yvar $verb $xvar
+(C) no causal relationship exists between $xvar and $yvar
+The answer is:
