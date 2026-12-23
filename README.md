@@ -1,13 +1,17 @@
 # Code for Large Language Models are Effective Priors for Causal Graph Discovery
 
-This repository contains the code for the article [_Large Language Models are Effective Priors for Causal Graph Discovery_](https://arxiv.org/abs/2405.13551) by [Victor-Alexandru Darvariu](https://victor.darvariu.me), [Stephen Hailes](http://www.cs.ucl.ac.uk/drupalpeople/S.Hailes.html) and [Mirco Musolesi](https://mircomusolesi.org), which has been accepted for publication in Proceedings of the Royal Society A subject to minor revisions. If you use this code, please consider citing [our article](https://arxiv.org/abs/2405.13551):
+This repository contains the code for the article [_Large Language Models are Effective Priors for Causal Graph Discovery_](https://doi.org/10.1098/rspa.2025.0439) by [Victor-Alexandru Darvariu](https://victor.darvariu.me), [Stephen Hailes](https://profiles.ucl.ac.uk/11262-steve-hailes) and [Mirco Musolesi](https://mircomusolesi.org), which has been accepted for publication in Proceedings of the Royal Society A subject to minor revisions. If you use this code, please consider citing [our article](https://doi.org/10.1098/rspa.2025.0439):
 
 ```
-@article{darvariu2026llm,
-  title = {Large Language Models are Effective Priors for Causal Graph Discovery},
-  journal = {arXiv:2405.13551},
-  author = {Darvariu, Victor-Alexandru and Hailes, Stephen and Musolesi, Mirco},
-  year = {2026},
+@article{darvariu2026llms,
+    author = {Darvariu, Victor-Alexandru and Hailes, Stephen and Musolesi, Mirco},
+    title = {Large language models are effective priors for causal graph discovery},
+    journal = {Proceedings of the Royal Society A: Mathematical, Physical and Engineering Sciences},
+    volume = {482},
+    number = {2352},
+    pages = {20250439},
+    year = {2026},
+    month = {12},
 }
 ```
 
@@ -133,4 +137,4 @@ Wrote causal discovery results to file /experiment_data/scores_demo/asia-1000_re
 You may adjust the dataset, scores matrix, and edge / MCTS budgets to suit your needs.
 
 ## Contact
-If you run into any issues when using this code, please contact Victor-Alexandru Darvariu at [victord@robots.ox.ac.uk](mailto:victord@robots.ox.ac.uk).
+If you run into any issues when using this code, please contact Victor-Alexandru Darvariu at [v.darvariu@sheffield.ac.uk](mailto:v.darvariu@sheffield.ac.uk).
