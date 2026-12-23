@@ -1,6 +1,6 @@
 # Code for Large Language Models are Effective Priors for Causal Graph Discovery
 
-This repository contains the code for the article [_Large Language Models are Effective Priors for Causal Graph Discovery_](https://doi.org/10.1098/rspa.2025.0439) by [Victor-Alexandru Darvariu](https://victor.darvariu.me), [Stephen Hailes](https://profiles.ucl.ac.uk/11262-steve-hailes) and [Mirco Musolesi](https://mircomusolesi.org), which has been accepted for publication in Proceedings of the Royal Society A subject to minor revisions. If you use this code, please consider citing [our article](https://doi.org/10.1098/rspa.2025.0439):
+This repository contains the code for the article [_Large Language Models are Effective Priors for Causal Graph Discovery_](https://doi.org/10.1098/rspa.2025.0439) by [Victor-Alexandru Darvariu](https://victor.darvariu.me), [Stephen Hailes](https://profiles.ucl.ac.uk/11262-steve-hailes) and [Mirco Musolesi](https://mircomusolesi.org). If you use this code, please consider citing [our publication](https://doi.org/10.1098/rspa.2025.0439):
 
 ```
 @article{darvariu2026llms,
